@@ -44,19 +44,15 @@ def SaveMessage(FileName, Message):
 # Exercise 4
 def TotalOfFile(FileName):
     try:
-        flag=1
+
         total=0
         file=open(FileName, "r")
         lines = file.readlines()
+        file.close()
         for i in lines:
-            i.strip()
+            i=i.strip()
             if i.isdigit()==True:
-                for s in i:
-                    if s==".":
-                        flag=0
-                if flag==1:
-                    total+=int(i)
-
+                total+=int(i)
         return total
 
     except  FileNotFoundError:
