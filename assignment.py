@@ -21,7 +21,7 @@ def ReadNumber(FileName):
         file.close()
         num.strip()
         if int(num)==True:
-            return int
+            return num
     
     except ValueError:
         print("Not a number")
