@@ -49,9 +49,10 @@ def TotalOfFile(FileName):
         lines = file.readlines()
         for i in lines:
             i.strip()
-            if int(i)==True:
-                total+=i
+            if i.isdigit()==True:
+                total+=int(i)
         return total
+
 
     except  FileNotFoundError:
         print("File not found")
