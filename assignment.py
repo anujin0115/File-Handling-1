@@ -53,6 +53,10 @@ def TotalOfFile(FileName):
             if c.isdigit()==True:
                 add=int(c)
                 total+=add
+            if c[0]=="-" and c[1:].isdigit()==True :
+                add = int(c)
+                total += add
+                
         return total
 
     except  FileNotFoundError:
