@@ -21,15 +21,15 @@ def ReadNumber(FileName):
         file.close()
         num.strip()
         if int(num)==True:
-            return True
-        else:
-            return False
+            return int
+    
     except ValueError:
         print("Not a number")
         return -1
     except FileNotFoundError:
         print("File not found")
         return -1
+
 
 # Exercise 3
 def SaveMessage(FileName, Message):
