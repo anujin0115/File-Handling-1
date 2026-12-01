@@ -20,7 +20,7 @@ def ReadNumber(FileName):
         num = file.readline()
         file.close()
         num.strip()
-        if int(num)=True:
+        if int(num)==True:
             return True
         else:
             return False
