@@ -51,7 +51,7 @@ def TotalOfFile(FileName):
         for i in lines:
             i.strip()
             if int(i)==True:
-                total+=1
+                total+=i
         return total
 
     except  FileNotFoundError:
